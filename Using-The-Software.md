@@ -94,7 +94,8 @@ Opens a dialog box for the currently highlighted memory channel or group, lettin
 
 Prompts you for confirmation and then removes the currently selected group or memory channel from the database.
 
-**Tune to Selected **
+**Tune to Selected**
+
 Tunes to the selected frequency and mode of the highlighted memory channel.
 
 **New Group (located on the left panel)**
