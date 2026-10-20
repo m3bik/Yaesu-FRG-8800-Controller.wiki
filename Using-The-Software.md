@@ -77,6 +77,7 @@ Opens a dialog allowing you to save the current frequency specifying its target 
 Lets you select a CSV file to bulk-import frequency channels directly into a chosen target memory group.  
 
 Below is an example CSV file, the Notes field is not mandatory.
+
 FrequencyMHz,Mode,StationName,Notes 
 9.580000,AM Wide,Radio Beijing International,Shortwave broadcast I hear each day at 6pm
 
