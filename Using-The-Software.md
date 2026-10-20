@@ -78,8 +78,7 @@ Lets you select a CSV file to bulk-import frequency channels directly into a cho
 
 Below is an example CSV file, the Notes field is not mandatory.
 
-FrequencyMHz,Mode,StationName,Notes 
-9.580000,AM Wide,Radio Beijing International,Shortwave broadcast I hear each day at 6pm
+<img width="537" height="106" alt="sample-csv-import" src="https://github.com/user-attachments/assets/aae27301-9f1f-4f87-8632-fb8f8df14ed9" />
 
 Under the “Mode” field if your entry just says “AM” it will import this as “AM Narrow”, if your entry says “FM” it will import this as “FM Narrow” and if your import says “CW” it will import this as “CW Wide”
 
@@ -103,6 +102,48 @@ Tunes to the selected frequency and mode of the highlighted memory channel.
 Opens a prompt allowing you to create a brand-new custom memory group.
 
 <img width="994" height="462" alt="memory-manager" src="https://github.com/user-attachments/assets/83447301-4a2a-4573-9c84-08ce6ce5d87e" />
+
+Note : These memory’s are saved local to your PC and not to your Yaesu radio.
+
+# Popular Bands
+
+The Popular Bands buttons provide a row of quick-access shortcut buttons pre-programmed with standard amateur radio bands and broadcast frequencies.  The default layout features shortcuts for LW, MW, popular amateur shortwave bands (160m, 80m, 60m, 40m, 30m, 20m, 10m), Airband and the 2m VHF band.
+
+Clicking any band button (such as 40m, 20m) instantly takes your receiver to that band's standard calling/operating frequency and automatically sets the correct default modulation mode
+
+For VHF bands like Air (118 MHz) or 2m (144 MHz), the software automatically checks if your VHF Converter Board option is enabled under Options, showing a warning message if you try to tune there without the required hardware or the option is not enabled.
+
+# VHF Converter Board
+
+The Yaesu FRG-8800 has an option to add a VHF converter board which allows you access 118–174 MHz.  If you have this board installed in your radio click “Options” and select “Enable VHF Converter Board” this should then show green on the top bar this will now allow you to tune to frequencies in the 118–174 MHz range.
+
+<img width="1058" height="73" alt="power" src="https://github.com/user-attachments/assets/47152219-4055-48ea-8de1-668d04ecca1e" />
+
+Once you enable this board in the software settings, it will remember this option for future use. 
+
+# Theme
+
+From the “Options” menu there is a “Theme” option, from this you can select a light or dark theme.  Whichever is selected will be saved for future use.   The default theme is light.
+
+# EiBi Database
+
+From the “Options” menu there is a “EiBi Database” option, from here you can “Update Schedule” this will force a schedule update, this is however done by default when you open the software.  There is also a “Reload local cache” option and this re-reads the local EiBi broadcast schedule file (eibi.csv) stored in your application's data directory.  It clears the current active station list in memory and re-parses the local CSV file from disk.  For most users there is no need to select these options as checks are made when you first open the software.  
+
+# Activity Log
+
+From the “Options” menu select “Enable activity log” and this will open a new window.  As long as that window is left open it will log commands that are sent to the radio such as changing frequency or mode etc.  You then have the option to “Export log CSV” and this will save the log as a CSV file on your local PC, or you can ”Clear Display” and this will clear what is currently shown.
+
+By default this log is also written to the %LocalAppData%\FRG8800Controller\activity.csv
+
+<img width="658" height="389" alt="activity-log" src="https://github.com/user-attachments/assets/874a4b21-26e2-4fde-b045-352168c02224" />
+
+From the “Options” menu there is a “Logging Filters” option where you can turn on or off various options relating to what is been logged. Under the “Logging Filters” option there is also an option where you can select the maximum log file size, by default this is set as 100MB, any changes to these option are saved.  
+
+# Automatic Software Updates
+
+Each time you open the software it will check for updates, if a new version is available a message will be displayed in the top right of the screen, you can click the link and download the new version.
+
+<img width="1310" height="76" alt="software-update" src="https://github.com/user-attachments/assets/970df17d-3dc8-43f7-8465-9252b40707df" />
 
 
 
